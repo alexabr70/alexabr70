@@ -22,3 +22,10 @@ Building focused, privacy-first iPhone utilities and health trackers with on-dev
 - [Free Daily Protein Calculator (ISSN)](https://porsi.okiapps.com/protein-calculator/)
 - [Free Calorie Deficit & Timeline Calculator](https://porsi.okiapps.com/calorie-deficit-calculator/)
 - [Honest Comparison: Porsi vs MyFitnessPal vs Cal AI](https://porsi.okiapps.com/compare/)
+
+## Open References & Free Browser Tools (Land Area)
+- [51 Global & Regional Land Area Units CSV & WGS84 Geodesy Guide](https://github.com/alexabr70/land-area-units-wgs84-guide)
+- [Free 51-Unit Land Area Converter (Rai, Alqueire, Bigha, Sào, Feddan, Sotka, Tsubo, Mu)](https://land-area.okiapps.com/land-area-converter/)
+- [Free Fence Length, Posts, Concrete & Plot Area Calculator](https://land-area.okiapps.com/fence-calculator/)
+- [WGS84 Land Area Accuracy & Regional Units Guide](https://land-area.okiapps.com/guides/wgs84-land-area-accuracy/)
+- [Honest Comparison: Land Area vs GPS Fields Area Measure vs Planimeter vs Google Earth](https://land-area.okiapps.com/compare/)
