@@ -50,3 +50,10 @@ Building focused, privacy-first iPhone utilities and health trackers with on-dev
 - [Free Uric Acid Converter (mg/dL ↔ µmol/L) & ACR/EULAR Thresholds (Printable PDF, 8 Languages)](https://gout.okiapps.com/tools/uric-acid-converter/)
 - [Practical Guide: Purines in Foods (Serving Sizes & Plant vs Animal Sources)](https://gout.okiapps.com/guides/purine-food-guide/)
 - [Honest Comparison: Gout Diet vs GoutPal & GoutSnap](https://gout.okiapps.com/compare/)
+
+## Open References & Free Browser Tools (VasoLog)
+- [Raynaud's Rheumatologist Visit Checklist & Templates (GitHub)](https://github.com/alexabr70/raynauds-rheumatologist-checklist)
+- [Free Printable Raynaud's Rheumatologist Visit Checklist (PDF, 8 Languages)](https://vasolog.okiapps.com/tools/rheumatologist-checklist/)
+- [Free Raynaud's Attack, Color Phase & Trigger Pattern Log (PDF, 8 Languages)](https://vasolog.okiapps.com/tools/attack-trigger-log/)
+- [Practical Guide: What to Track in a Raynaud's Attack Diary](https://vasolog.okiapps.com/guides/raynauds-symptom-diary/)
+- [Honest Comparison: VasoLog vs Bearable & CareClinic](https://vasolog.okiapps.com/compare/)
