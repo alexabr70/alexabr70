@@ -36,3 +36,10 @@ Building focused, privacy-first iPhone utilities and health trackers with on-dev
 - [Free STOP-Bang Snoring & Sleepiness Risk Self-Check (8 Questions)](https://sonya.okiapps.com/snore-risk-check/)
 - [Free Printable Sleep Doctor Visit Checklist (PDF)](https://sonya.okiapps.com/sleep-doctor-checklist/)
 - [Honest Comparison: Sonya vs SnoreLab vs Sleep Cycle](https://sonya.okiapps.com/compare/)
+
+## Open References & Free Browser Tools (Balm)
+- [CBT Thought Record Templates & 10 Cognitive Distortions CSV](https://github.com/alexabr70/cbt-thought-record-template)
+- [Free CBT Thought Record Builder (Printable PDF, 8 Languages)](https://balm.okiapps.com/cbt-thought-record/)
+- [Free GAD-7 Anxiety Self-Check (Printable PDF, 8 Languages)](https://balm.okiapps.com/anxiety-check-gad7/)
+- [10 Common Cognitive Distortions Guide with CBT Reframes](https://balm.okiapps.com/guides/cognitive-distortions/)
+- [Honest Comparison: Balm vs Daylio vs Stoic](https://balm.okiapps.com/compare/)
