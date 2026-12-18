@@ -1,0 +1,24 @@
+# Alex Abrashkin — OkiApps (Independent iOS Studio)
+
+Building focused, privacy-first iPhone utilities and health trackers with on-device processing, zero ads, and no mandatory accounts.
+
+🌐 **Studio Portfolio:** [okiapps.com](https://okiapps.com/) · [okiapps.com/ru/](https://okiapps.com/ru/) · [llms.txt](https://okiapps.com/llms.txt)
+✉️ **Support:** `support@okiapps.com`
+
+## iPhone Apps
+
+| App | Focus | Website | App Store |
+| --- | --- | --- | --- |
+| **Porsi** | Honest AI photo & voice calorie counter, macros & food diary (1 full free AI analysis/day, no account) | [porsi.okiapps.com](https://porsi.okiapps.com/) | [App Store](https://apps.apple.com/app/id6792376563) |
+| **Land Area & Distance: GPS Map** | Geodesic WGS84 field, plot, cutout & roof area measure with CAD PDF / KML / GPX export | [land-area.okiapps.com](https://land-area.okiapps.com/) | [App Store](https://apps.apple.com/app/id6845757316) |
+| **Sonya** | 100% on-device snoring & sleep recorder with free playback and doctor audio clips | [sonya.okiapps.com](https://sonya.okiapps.com/) | [App Store](https://apps.apple.com/app/id6804438735) |
+| **Balm** | Private encrypted CBT thought journal, mood trends & therapist PDF summary | [balm.okiapps.com](https://balm.okiapps.com/) | [App Store](https://apps.apple.com/app/id6778720218) |
+| **Gout Diet** | Uric acid, gout flare & 123-food purine diary with printable doctor PDF | [gout.okiapps.com](https://gout.okiapps.com/) | [App Store](https://apps.apple.com/app/id6775062903) |
+| **VasoLog** | Raynaud's Phenomenon symptom diary with auto weather triggers & rheumatologist PDF | [vasolog.okiapps.com](https://vasolog.okiapps.com/) | [App Store](https://apps.apple.com/app/id6772082324) |
+
+## Open References & Free Browser Tools (Porsi)
+- [Photo Calorie Accuracy Guide & Hidden Calories CSV](https://github.com/alexabr70/photo-calorie-accuracy-guide)
+- [Free Mifflin-St Jeor Calorie & Macro Calculator](https://porsi.okiapps.com/calorie-calculator/)
+- [Free Daily Protein Calculator (ISSN)](https://porsi.okiapps.com/protein-calculator/)
+- [Free Calorie Deficit & Timeline Calculator](https://porsi.okiapps.com/calorie-deficit-calculator/)
+- [Honest Comparison: Porsi vs MyFitnessPal vs Cal AI](https://porsi.okiapps.com/compare/)
