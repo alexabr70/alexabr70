@@ -43,3 +43,10 @@ Building focused, privacy-first iPhone utilities and health trackers with on-dev
 - [Free GAD-7 Anxiety Self-Check (Printable PDF, 8 Languages)](https://balm.okiapps.com/anxiety-check-gad7/)
 - [10 Common Cognitive Distortions Guide with CBT Reframes](https://balm.okiapps.com/guides/cognitive-distortions/)
 - [Honest Comparison: Balm vs Daylio vs Stoic](https://balm.okiapps.com/compare/)
+
+## Open References & Free Browser Tools (Gout Diet)
+- [Open Purine Food Table (123 Foods, 8 Languages, USDA Release 2 CSV/JSON)](https://github.com/alexabr70/purine-food-table)
+- [Free Interactive Purine Food Table & Meal Purine Calculator (123 Foods, 8 Languages)](https://gout.okiapps.com/tools/purine-table/)
+- [Free Uric Acid Converter (mg/dL ↔ µmol/L) & ACR/EULAR Thresholds (Printable PDF, 8 Languages)](https://gout.okiapps.com/tools/uric-acid-converter/)
+- [Practical Guide: Purines in Foods (Serving Sizes & Plant vs Animal Sources)](https://gout.okiapps.com/guides/purine-food-guide/)
+- [Honest Comparison: Gout Diet vs GoutPal & GoutSnap](https://gout.okiapps.com/compare/)
