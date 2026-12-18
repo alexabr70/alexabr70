@@ -29,3 +29,10 @@ Building focused, privacy-first iPhone utilities and health trackers with on-dev
 - [Free Fence Length, Posts, Concrete & Plot Area Calculator](https://land-area.okiapps.com/fence-calculator/)
 - [WGS84 Land Area Accuracy & Regional Units Guide](https://land-area.okiapps.com/guides/wgs84-land-area-accuracy/)
 - [Honest Comparison: Land Area vs GPS Fields Area Measure vs Planimeter vs Google Earth](https://land-area.okiapps.com/compare/)
+
+## Open References & Free Browser Tools (Sonya)
+- [iPhone Snoring Recording Guide & Printable Sleep Doctor Checklists](https://github.com/alexabr70/iphone-snoring-recording-guide)
+- [Free Sleep Cycle & Wake-Up Time Calculator (90-Minute Cycles)](https://sonya.okiapps.com/sleep-cycle-calculator/)
+- [Free STOP-Bang Snoring & Sleepiness Risk Self-Check (8 Questions)](https://sonya.okiapps.com/snore-risk-check/)
+- [Free Printable Sleep Doctor Visit Checklist (PDF)](https://sonya.okiapps.com/sleep-doctor-checklist/)
+- [Honest Comparison: Sonya vs SnoreLab vs Sleep Cycle](https://sonya.okiapps.com/compare/)
