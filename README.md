@@ -9,12 +9,12 @@ Building focused, privacy-first iPhone utilities and health trackers with on-dev
 
 | App | Focus | Website | App Store |
 | --- | --- | --- | --- |
-| **Porsi** | Honest AI photo & voice calorie counter, macros & food diary (1 full free AI analysis/day, no account) | [porsi.okiapps.com](https://porsi.okiapps.com/) | [App Store](https://apps.apple.com/app/id6792376563) |
-| **Land Area & Distance: GPS Map** | Geodesic WGS84 field, plot, cutout & roof area measure with CAD PDF / KML / GPX export | [land-area.okiapps.com](https://land-area.okiapps.com/) | [App Store](https://apps.apple.com/app/id6845757316) |
-| **Sonya** | 100% on-device snoring & sleep recorder with 15–20 s morning recap, free last 7 nights & doctor clips | [sonya.okiapps.com](https://sonya.okiapps.com/) | [App Store](https://apps.apple.com/app/id6804438735) |
-| **Balm** | Private encrypted CBT thought journal, mood trends & therapist PDF summary | [balm.okiapps.com](https://balm.okiapps.com/) | [App Store](https://apps.apple.com/app/id6778720218) |
-| **Gout Diet** | Uric acid, gout flare & 123-food purine diary with printable doctor PDF | [gout.okiapps.com](https://gout.okiapps.com/) | [App Store](https://apps.apple.com/app/id6775062903) |
-| **VasoLog** | Raynaud's Phenomenon symptom diary with auto weather triggers & rheumatologist PDF | [vasolog.okiapps.com](https://vasolog.okiapps.com/) | [App Store](https://apps.apple.com/app/id6772082324) |
+| **Porsi** (`v1.1.2`) | Honest AI photo & voice calorie counter, macros & food diary (1 full free AI analysis/day, no account) | [porsi.okiapps.com](https://porsi.okiapps.com/) · [Changelog](https://porsi.okiapps.com/changelog/) | [App Store](https://apps.apple.com/app/id6792376563) |
+| **Land Area & Distance: GPS Map** (`v1.2.2`) | Geodesic WGS84 field, plot, cutout & roof area measure with CAD PDF / KML / GPX export | [land-area.okiapps.com](https://land-area.okiapps.com/) · [Changelog](https://land-area.okiapps.com/changelog/) | [App Store](https://apps.apple.com/app/id6845757316) |
+| **Sonya** (`v1.1.1`) | 100% on-device snoring & sleep recorder with 15–20 s morning recap, free last 7 nights & doctor clips | [sonya.okiapps.com](https://sonya.okiapps.com/) · [Changelog](https://sonya.okiapps.com/changelog/) | [App Store](https://apps.apple.com/app/id6804438735) |
+| **Balm** (`v1.3.0`) | Private encrypted CBT thought journal, mood trends & therapist PDF summary | [balm.okiapps.com](https://balm.okiapps.com/) · [Changelog](https://balm.okiapps.com/changelog/) | [App Store](https://apps.apple.com/app/id6778720218) |
+| **Gout Diet** (`v1.1.0`) | Uric acid, gout flare & 123-food purine diary with printable doctor PDF | [gout.okiapps.com](https://gout.okiapps.com/) · [Changelog](https://gout.okiapps.com/changelog/) | [App Store](https://apps.apple.com/app/id6775062903) |
+| **VasoLog** (`v1.1.17`) | Raynaud's Phenomenon symptom diary with auto weather triggers & rheumatologist PDF | [vasolog.okiapps.com](https://vasolog.okiapps.com/) · [Changelog](https://vasolog.okiapps.com/changelog/) | [App Store](https://apps.apple.com/app/id6772082324) |
 
 ## Open References & Free Browser Tools (Porsi)
 - [Photo Calorie Accuracy Guide & Hidden Calories CSV](https://github.com/alexabr70/photo-calorie-accuracy-guide)
